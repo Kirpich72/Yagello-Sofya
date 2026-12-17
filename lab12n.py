@@ -1,6 +1,6 @@
 # был использован gemini для генерации списка expenses
 surname = 'Ягелло'
-glasnie = set('уеыаоэяиюё')
+glasnie = 'уеыаоэяиюё'
 var = ((sum(1 for i in surname if i.lower() in glasnie))*15)%17
 print('вариант:', var)
 expenses = [
@@ -17,7 +17,7 @@ expenses = [
 ]
 def sum_spendings(spisok):
     slovar = {}
-    for key, value in expenses:
+    for key, value in spisok:
         slovar[key] = slovar.get(key, 0) + value
     return slovar
 print(sum_spendings(expenses))
